@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            padding: 10px 20px;
+            border-radius: 10px;
+            background-color: rgb(255, 0, 0);
+            color: white;
+        }
+        button:hover{
+            background-color: aqua;
+            color: black;
+        }
+        body{
+            align-items: center;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="math()">Run</button>
+    <script>
+        function math() {
+            let number=prompt("sumbit any number")
+let square=number*number
+let cube= number*number*number
+alert (`square of ${number} is ${square}
+cube of ${number} is ${cube}
+`)
+        }
+
+    </script>
+</body>
+</html>
